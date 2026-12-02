@@ -10,7 +10,7 @@
 
 ## ビルドと検査
 
-この樹は完成済みで、ローカル正本は `/srv/archive/tane-tsutsumi`。公開PDFを正とし、柄や折りを足さない。フォントはリポジトリ内のIBM Plexを使い、ホストのフォントには依存しない。作り直すときだけ、樹を `/srv/hot` か `/srv/oneoff` に戻してからHandsのpi槽で実行する（アーカイブパスのままでは `hands-exec` が受け付けない）。
+この樹は完成済みで、ローカル正本は `/srv/stable/tane-tsutsumi`。公開PDFを正とし、柄や折りを足さない。フォントはリポジトリ内のIBM Plexを使い、ホストのフォントには依存しない。作り直すときだけ、樹を `/srv/hot` か `/srv/oneoff` に戻してからHandsのpi槽で実行する（アーカイブパスのままでは `hands-exec` が受け付けない）。
 
 ```sh
 hands-exec pi /srv/hot/tane-tsutsumi -- env \
